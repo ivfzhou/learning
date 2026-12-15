@@ -2,6 +2,10 @@
 
 1. [ECMA_262_2023.pdf](./ECMA_262_2023.pdf)
 1. https://developer.mozilla.org/en-US/docs/Web/JavaScript
+1. JavaScript 代码的执行过程：  
+   先执行宏任务，期间产生的微任务加入队列，再依次执行微任务，清理微任务队列期间产生的微任务也加入队列尾部，整个微任务队列清空后，执行下一个宏任务。  
+   宏任务类型有 setTimeout、setInterval 的回调，脚本文件，IO UI事件。  
+   await Promise 就产生一个微任务，加入队列，挂起此处代码执行。Promise 敲定也要加入微任务，轮到下次执行微任务时，才能继续执行。
 
 ## 1.1 语法
 
