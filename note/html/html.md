@@ -1,9 +1,11 @@
 # 一、笔记
 
-1. [html_standard_2024.pdf](./html_standard_2024.pdf)
+1. HTML 标准目前主要由 WHATWG（Web Hypertext Application Technology Working Group，网页超文本应用技术工作组）制定和维护。在历史上，W3C（万维网联盟）曾负责 HTML 的标准化工作。标准文档网址 https://html.spec.whatwg.org。
 1. https://developer.mozilla.org/en-US/docs/Web/HTML
-1. html 标签名和属性名全部小写。
+1. HTML 标签里的元素名不区分大小写。
 1. HTML5 中的默认字符集为 UTF-8。
+1. 行级元素仅会占用由定义它的标签所包裹起来的空间。块级元素将会占用其父元素（容器）的全部空间。
+1. 建议采用文件夹名和文件名使用小写、不带空格、用连字符分隔单词的命名方式。
 
 # 二、标签
 
