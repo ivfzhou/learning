@@ -1,6 +1,8 @@
 # 一、笔记
 
+1. HTML 全称 Hyper Text Markup Language，超文本标记语言。 
 1. HTML 标准目前主要由 WHATWG（Web Hypertext Application Technology Working Group，网页超文本应用技术工作组）制定和维护。在历史上，W3C（万维网联盟）曾负责 HTML 的标准化工作。标准文档网址 https://html.spec.whatwg.org。
+1. [HTML Living Standard — Last Updated 21 December 2026.pdf](./HTML Living Standard — Last Updated 21 December 2026.pdf)
 1. https://developer.mozilla.org/en-US/docs/Web/HTML
 1. HTML 标签里的元素名不区分大小写。
 1. HTML5 中的默认字符集为 UTF-8。

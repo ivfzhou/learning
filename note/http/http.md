@@ -1,5 +1,6 @@
 # 一、笔记
 
+1. HTTP 全称 Hyper Text Transfer Protocol，超文本传输协议。
 1. CORS 响应头：
    - Access-Control-Allow-Origin：这个头指定了哪些源可以访问这个资源。它可以包含一个具体的源，或者 "*" 表示允许任何源。
    - Access-Control-Allow-Methods：这个头指定了哪些 HTTP 方法可以用来访问资源，例如 GET、POST、PUT。
