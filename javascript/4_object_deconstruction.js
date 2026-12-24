@@ -1,3 +1,6 @@
+// 对象解构的同时重命名字段名。
+
+
 const obj = {
     a: 'a',
     b: 'b'
@@ -8,4 +11,4 @@ function fn({ a: aa }) {
     console.log(aa)
 }
 
-fn(obj)
+fn(obj) // a
