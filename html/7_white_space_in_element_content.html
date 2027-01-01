@@ -1,0 +1,29 @@
+<!-- 元素内容中的空白字符 -->
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"/>
+    <title>元素内容中的空白字符</title>
+</head>
+<body>
+
+<!--
+  大多数元素内容中的空白序列会合并成一个空格。
+  <pre> 元素是个例外。
+-->
+<p>Dogs are silly</p>
+<p>
+    Dogs
+    are
+    silly
+</p>
+<pre>
+Dogs
+ are
+  silly
+</pre>
+
+</body>
+</html>

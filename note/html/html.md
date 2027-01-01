@@ -1,8 +1,9 @@
 # 一、笔记
 
 1. HTML 全称 Hyper Text Markup Language，超文本标记语言。 
-1. HTML 标准目前主要由 WHATWG（Web Hypertext Application Technology Working Group，网页超文本应用技术工作组）制定和维护。在历史上，W3C（万维网联盟）曾负责 HTML 的标准化工作。标准文档网址 https://html.spec.whatwg.org。
-1. [HTML Living Standard — Last Updated 21 December 2026.pdf](./HTML Living Standard — Last Updated 21 December 2026.pdf)
+1. HTML 标准目前主要由 WHATWG（Web Hypertext Application Technology Working Group，网页超文本应用技术工作组）制定和维护。在历史上，W3C（万维网联盟）曾负责 HTML 的标准化工作。
+   标准文档网址 https://html.spec.whatwg.org。
+1. [HTML Living Standard — Last Updated 21 December 2026.pdf](HTML%20Living%20Standard%20%E2%80%94%20Last%20Updated%2021%20December%202026.pdf)
 1. https://developer.mozilla.org/en-US/docs/Web/HTML
 1. HTML 标签里的元素名不区分大小写。
 1. HTML5 中的默认字符集为 UTF-8。
@@ -158,7 +159,77 @@
     ```html
     <!--[if IE 8]> .... some HTML here .... <![endif]-->
     ```
+
 ## 2.2 格式化
+
+- **`<em>`**：定义强调文本。
+  - 默认 CSS 值：
+    ```css
+    em {
+        font-style: italic;
+    }
+    ```
+- **`<i>`**：定义以不同的语气或情态表达的文本部分。
+  - 默认 CSS 值：
+    ```css
+    i {
+        font-style: italic;
+    }
+    ```
+- **`<strong>`**：定义重要的文本。
+  - 默认 CSS 值：
+    ```css
+    strong {
+        font-weight: bold;
+    }
+    ```
+- **`<b>`**：定义粗体文本。
+  - 默认 CSS 值：
+    ```css
+    b {
+        font-weight: bold;
+    }
+    ```
+- **`<u>`**：定义未明确表达且样式与普通文本不同的文本。
+  - 默认 CSS 值：
+    ```css
+    u {
+        text-decoration: underline;
+    }
+    ```
+- **`<blockquote>`**：定义长的引用。
+  - cite="*URL*"：规定引用的来源。
+  - 默认 CSS 值：
+    ```css
+    blockquote {
+        display: block;
+        margin-top: 1em;
+        margin-bottom: 1em;
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    ```
+- **`<q>`**：定义短的引用。
+  - cite="*URL*"：规定引用的来源 URL。
+  - 默认 CSS 值：
+    ```css
+    q {
+        display: inline;
+    }
+    q:before {
+        content: open-quote;
+    }
+    q:after {
+        content: close-quote;
+    }
+    ```
+- **`<cite>`**：定义作品的标题。
+  - 默认 CSS 值：
+    ```css
+    cite {
+        font-style: italic;
+    }
+    ```
 - **`<abbr>`**：定义缩写词或首字母缩略词。
   - 默认 CSS 值：
     ```css
@@ -174,7 +245,22 @@
         font-style: italic;
     }
     ```
-- **`<b>`**：定义粗体文本。
+- **`<sup>`**：定义上标文本。
+  - 默认 CSS 值：
+    ```css
+    sup {
+        vertical-align: super;
+        font-size: smaller;
+    }
+    ```
+- **`<sub>`**：定义下标文本。
+  - 默认 CSS 值：
+    ```css
+    sub {
+        vertical-align: sub;
+        font-size: smaller;
+    }
+    ```
 - **`<bdi>`**：定义文本方向，使其脱离其周围文本的方向设置。
 - **`<bdo>`**：定义文字方向。
   - dir="ltr | rtl"：必需。规定 bdo 元素内文字的方向。
@@ -182,25 +268,6 @@
     ```css
     bdo {
         unicode-bidi: bidi-override;
-    }
-    ```
-- **`<blockquote>`**：定义长的引用。
-  - cite="*URL*"：规定引用的来源。
-  - 默认 CSS 值：
-    ```css
-    blockquote {
-        display: block;
-        margin-top: 1em;
-        margin-bottom: 1em;
-        margin-left: 40px;
-        margin-right: 40px;
-    }
-    ```
-- **`<cite>`**：定义作品的标题。
-  - 默认 CSS 值：
-    ```css
-    cite {
-        font-style: italic;
     }
     ```
 - **`<code>`**：定义一段计算机代码。
@@ -224,20 +291,6 @@
   - 默认 CSS 值：
     ```css
     dfn {
-        font-style: italic;
-    }
-    ```
-- **`<em>`**：定义强调文本。
-  - 默认 CSS 值：
-    ```css
-    em {
-        font-style: italic;
-    }
-    ```
-- **`<i>`**：定义以不同的语气或情态表达的文本部分。
-  - 默认 CSS 值：
-    ```css
-    i {
         font-style: italic;
     }
     ```
@@ -286,20 +339,6 @@
 - **`<progress>`**：定义任务进度。
   - max="*num*"：规定任务所需的总工作量。默认值为 1。
   - value="*num*"：规定任务已完成的部分。
-- **`<q>`**：定义短的引用。
-  - cite="*URL*"：规定引用的源 URL。
-  - 默认 CSS 值：
-    ```css
-    q {
-        display: inline;
-    }
-    q:before {
-        content: open-quote;
-    }
-    q:after {
-        content: close-quote;
-    }
-    ```
 - **`<rp>`**：定义在不支持 ruby 注释的浏览器中显示的内容。
 - **`<rt>`**：定义字符的解释/发音（针对东亚印刷术）。
   - 默认 CSS 值：
@@ -328,39 +367,9 @@
     }
     ```
 - **`<small>`**：定义小号文本。
-- **`<strong>`**：定义重要的文本。
-  - 默认 CSS 值：
-    ```css
-    strong {
-        font-weight: bold;
-    }
-    ```
-- **`<sup>`**：定义上标文本。
-  - 默认 CSS 值：
-    ```css
-    sup {
-        vertical-align: super;
-        font-size: smaller;
-    }
-    ```
-- **`<sub>`**：定义下标文本。
-  - 默认 CSS 值：
-    ```css
-    sub {
-        vertical-align: sub;
-        font-size: smaller;
-    }
-    ```
 - **`<template>`**：定义用作容纳页面加载时隐藏内容的容器。
 - **`<time>`**：定义日期/时间。
   - datetime="*datetime*"：表示 time 元素的机器可读的格式。
-- **`<u>`**：定义未明确表达且样式与普通文本不同的文本。
-  - 默认 CSS 值：
-    ```css
-    u {
-        text-decoration: underline;
-    }
-    ```
 - **`<var>`**：定义变量。
   - 默认 CSS 值：
     ```css
@@ -572,6 +581,7 @@
   - alt="*text*"：规定图像的替代文本。
   - crossorigin="anonymous | use-credentials"：允许使用来自允许跨域访问的第三方网站的图像与画布（canvas）一起使用。
   - height="*px*"：规定图像的高度。
+  - width="*px*"：规定图像的宽度。
   - ismap="ismap"：将图像定义为服务器端图像映射。
   - loading="eager | lazy"：指定浏览器是否应立即加载图像，或者推迟加载图像直到满足某些条件。
   - longdesc="*URL*"：规定指向图像详细描述的 URL。
@@ -580,7 +590,6 @@
   - src="*URL*"：规定图像的路径。
   - srcset="*URLList*"：规定在不同情况下使用的图像文件列表。
   - usemap="*#mapname*"：将图像定义为客户器端图像映射。
-  - width="*px*"：规定图像的宽度。
   - 默认 CSS 值：
     ```css
     img {
@@ -733,16 +742,16 @@
         color: (internal value);
     }
     ```
-- **`<link>`**：定义文档与外部资源的关系（最常用于链接样式表）。
-  - crossorigin="anonymous | use-credentials"：规定元素如何处理跨源请求。
+- **`<link>`**：单标签。定义文档与外部资源的关系（最常用于链接样式表）。
+  - rel="alternate| author | dns-prefetch | help | icon | license | next | pingback | preconnect | prefetch | preload | prerender | prev | search | stylesheet"：必需。规定当前文档和被链接文档之间的关系。
   - href="*URL*"：规定被链接文档的位置。
+  - crossorigin="anonymous | use-credentials"：规定元素如何处理跨源请求。
   - hreflang="*语言代码*"：规定被链接文档中文本的语言。
   - media="*媒体查询*"：规定被链接文档将在什么设备上显示。
   - referrerpolicy="no-referrer | no-referrer-when-downgrade | origin | origin-when-cross-origin | unsafe-url"：规定获取资源时要使用哪个引用者。
-  - rel="alternate| author | dns-prefetch | help | icon | license | next | pingback | preconnect | prefetch | preload | prerender | prev | search | stylesheet"：必需。规定当前文档和被链接文档之间的关系。
-  - sizes="*HeightxWidth* | any"：规定被链接资源的尺寸。仅适用于 rel="icon"。
+  - sizes="*Height*x*Width* | any"：规定被链接资源的尺寸。仅适用于 rel="icon"。
   - title：定义首选或备用样式表。
-  - type="媒体类型"：规定被链接文档的媒体类型。
+  - type="*媒体类型*"：规定被链接文档的媒体类型。
   - 默认 CSS 值：
     ```css
     link {
@@ -759,19 +768,6 @@
 
 ## 2.8 列表
 
-- **`<menu>`**：定义无序列表。
-  - 默认 CSS 值：
-    ```css
-    menu {
-        display: block;
-        list-style-type: disc;
-        margin-block-start: 1em;
-        margin-block-end: 1em;
-        margin-inline-start: 0px;
-        margin-inline-end: 0px;
-        padding-inline-start: 40px;
-    }
-    ```
 - **`<ul>`**：定义无序列表。
   - 默认 CSS 值：
     ```css
@@ -833,6 +829,19 @@
     dd {
         display: block;
         margin-left: 40px;
+    }
+    ```
+- **`<menu>`**：定义无序列表。
+  - 默认 CSS 值：
+    ```css
+    menu {
+        display: block;
+        list-style-type: disc;
+        margin-block-start: 1em;
+        margin-block-end: 1em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        padding-inline-start: 40px;
     }
     ```
 
@@ -1067,18 +1076,11 @@
 
 ## 2.11 元信息
 
-- **`<head>`**：包含文档的元数据/信息。
-  - 默认 CSS 值：
-    ```css
-    head {
-        display: none;
-    }
-    ```
-- **`<meta>`**：定义关于 HTML 文档的元数据。
+- **`<meta>`**：单标签。定义关于 HTML 文档的元数据。
   - charset="*字符集*"：规定 HTML 文档的字符编码。
-  - content="*txt*"：规定与 http-equiv 或 name 属性关联的值。
-  - http-equiv="content-security-policy | content-type | default-style | refresh"：为 content 属性的信息/值提供 HTTP 标头。
   - name="application-name | author | description | generator | keywords | viewport"：规定元数据的名称。
+  - http-equiv="content-security-policy | content-type | default-style | refresh"：为 content 属性的信息/值提供 HTTP 标头。
+  - content="*txt*"：规定与 http-equiv 或 name 属性关联的值。
   - 例子：
     ```html
     <head>
